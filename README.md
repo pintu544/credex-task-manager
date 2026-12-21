@@ -47,5 +47,3 @@ Tables `credex_users` / `credex_tasks` are auto-created on first API call.
 Errors: `{error, details?}` with 400 validation / 401 unauthenticated / 404 not found / 409 duplicate email.
 All task queries are scoped to the signed-in user.
 
-## Screenshots
-![Dashboard](public/screenshot.png)
